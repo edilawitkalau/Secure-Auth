@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SecureAuth Prototype</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <span class="brand-mark">S</span>
+          <strong>SecureAuth</strong>
+        </div>
+        <nav aria-label="Main">
+          <button class="nav-item active" data-view="dashboard"><span>▦</span>Dashboard</button>
+          <button class="nav-item" data-view="profile"><span>⌂</span>Profile</button>
+          <button class="nav-item" data-view="audit"><span>▤</span>Audit Logs</button>
+          <button class="nav-item" data-view="access"><span>!</span>Denied Test</button>
+        </nav>
+        <button id="logoutBtn" class="nav-item logout"><span>↪</span>Logout</button>
+      </aside>
+
+      <section class="workspace">
+        <header class="topbar">
+          <label class="search">
+            <span>⌕</span>
+            <input id="searchInput" type="search" placeholder="Search audit events">
+          </label>
+          <div class="top-actions">
+            <span id="apiStatus" class="status-dot">API offline</span>
+            <button id="refreshBtn" class="icon-button" title="Refresh data">↻</button>
+            <div class="avatar" id="avatar">A</div>
+          </div>
+        </header>
+
+        <section id="authView" class="auth-layout">
+          <div class="welcome-panel">
+            <span class="pill">SecureAuth Portal</span>
+            <h1>Secure access, simplified</h1>
+            <p>SecureAuth helps users create protected accounts, start secure sessions, manage profile security, and review audit activity from one authentication dashboard.</p>
+            <div class="welcome-stats">
+              <article><strong>Auth</strong><span>Login and registration</span></article>
+              <article><strong>Session</strong><span>Active device tracking</span></article>
+              <article><strong>Audit</strong><span>Stored security events</span></article>
+            </div>
+            <div class="trust-row">
+              <span>✓ SSL</span>
+              <span>✓ Encrypted</span>
+              <span>▣ Audited</span>
+            </div>
+          </div>
+
+          <div class="auth-card">
+            <form id="loginForm" class="form-stack">
+              <h2>Secure Login</h2>
+              <label>Username or Email<input name="identifier" value="alex" required></label>
+              <label>Password<input name="password" type="password" value="Secure123!" required></label>
+              <label class="check"><input type="checkbox" checked> Remember me</label>
+              <div class="auth-actions">
+                <button class="primary" type="submit">Login</button>
+                <button id="registerTab" class="secondary" type="button">Register</button>
+              </div>
+            </form>
+
+            <form id="registerForm" class="form-stack hidden">
+              <h2>Registration</h2>
+              <label>Full Name<input name="fullName" placeholder="Full Name" required></label>
+              <label>Email<input name="email" type="email" placeholder="name@example.com" required></label>
+              <label>Username<input name="username" placeholder="username" required></label>
+              <label>Password<input name="password" type="password" placeholder="Password" required></label>
+              <div class="strength"><span></span><strong>Strong</strong></div>
+              <label class="check"><input name="twoFactor" type="checkbox" checked> Enable two-factor authentication</label>
+              <div class="auth-actions">
+                <button class="success" type="submit">Create Account</button>
+                <button id="loginTab" class="secondary" type="button">Login</button>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <section id="appView" class="app-grid hidden">
+          <section id="dashboardView" class="view active-view">
+            <h1>Dashboard</h1>
+            <div class="welcome-card">
+              <div>
+                <h2>Welcome</h2>
+                <h3>Secure Session Active</h3>
+                <p>Your secure session is active and connected to the backend Auth module.</p>
+                <button id="detailsBtn" class="secondary">View Details</button>
+              </div>
+              <div class="shield-panel">
+                <div class="shield">ϟ</div>
+                <span>Active Sessions</span>
+                <strong id="activeSessionCount">0</strong>
+              </div>
+            </div>
+
+            <div class="metric-grid">
+              <article>
+                <span>Last Login</span>
+                <strong id="lastLogin">Today</strong>
+              </article>
+              <article>
+                <span>Security Score</span>
+                <strong class="green" id="securityScore">Excellent</strong>
+              </article>
+              <article>
+                <span>Storage</span>
+                <strong>JSON DB</strong>
+              </article>
+            </div>
+
+            <section class="panel">
+              <div class="panel-head">
+                <h2>Recent Activity</h2>
+                <button class="link-button" data-view-jump="audit">Feed</button>
+              </div>
+              <div id="recentActivity" class="activity-list"></div>
+            </section>
+          </section>
+
+          <section id="profileView" class="view">
+            <h1>User Profile</h1>
+            <div class="profile-banner">
+              <div class="profile-icon" id="profileIcon">A</div>
+              <h2 id="profileName">Alex Carter</h2>
+              <p id="profileEmail">alex@secureauth.local</p>
+            </div>
+            <div class="two-column">
+              <form id="profileForm" class="panel form-stack">
+                <h2>Personal Information</h2>
+                <label>Full Name<input name="fullName" id="profileFullName"></label>
+                <label>Email<input id="profileEmailInput" disabled></label>
+                <label>Phone Number<input name="phone" id="profilePhone"></label>
+                <button class="primary" type="submit">Save Profile</button>
+              </form>
+              <section class="panel">
+                <h2>Security Settings</h2>
+                <button class="secondary full">Change Password</button>
+                <label class="switch-row">Two-Factor Authentication<input id="twoFactorToggle" type="checkbox"></label>
+                <p class="muted">Changing this setting calls the Profile API and writes to storage.</p>
+              </section>
+            </div>
+            <section class="panel">
+              <div class="panel-head">
+                <h2>Active Sessions</h2>
+                <button id="sessionReload" class="link-button">Reload</button>
+              </div>
+              <table>
+                <thead><tr><th>Device</th><th>Location</th><th>Last Active</th><th>Status</th></tr></thead>
+                <tbody id="sessionsTable"></tbody>
+              </table>
+            </section>
+          </section>
+
+          <section id="auditView" class="view">
+            <div class="panel-head">
+              <h1>Audit Logs</h1>
+              <button id="loadAuditBtn" class="primary small">Load Logs</button>
+            </div>
+            <section class="panel table-panel">
+              <table>
+                <thead><tr><th>Timestamp</th><th>Event Type</th><th>User</th><th>IP Address</th><th>Status</th><th>Message</th></tr></thead>
+                <tbody id="auditTable"></tbody>
+              </table>
+            </section>
+          </section>
+
+          <section id="accessView" class="view">
+            <div class="denied-card">
+              <div class="lock-art">⌧</div>
+              <h1>Access Denied</h1>
+              <p>You do not have permission to view this resource or your session has expired.</p>
+              <div class="button-row">
+                <button class="secondary" data-view-jump="dashboard">Go Back</button>
+                <button id="simulateDeniedBtn" class="primary">Call Protected API Without Token</button>
+              </div>
+            </div>
+          </section>
+
+        </section>
+      </section>
+    </main>
+
+    <div id="toast" role="status"></div>
+    <script src="/app.js"></script>
+  </body>
+</html>

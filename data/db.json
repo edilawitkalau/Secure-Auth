@@ -1,0 +1,307 @@
+{
+  "users": [
+    {
+      "id": "usr_alex",
+      "fullName": "Alex Carter",
+      "email": "alex@secureauth.local",
+      "username": "alex",
+      "password": "Secure123!",
+      "phone": "+1 555 0142",
+      "twoFactor": true,
+      "role": "Security Admin",
+      "securityScore": 96
+    }
+  ],
+  "sessions": [
+    {
+      "id": "ses_a180b806",
+      "token": "c239ada4629c6854ed92f703657c9e6a6504",
+      "userId": "usr_alex",
+      "device": "Browser prototype",
+      "location": "Local workstation",
+      "lastActive": "2026-05-07T05:41:05.595Z",
+      "active": true
+    },
+    {
+      "id": "ses_b52bf3c6",
+      "token": "b0d66dd6b90f53facfd18b9e3f4d0a74f59d",
+      "userId": "usr_alex",
+      "device": "Browser prototype",
+      "location": "Local workstation",
+      "lastActive": "2026-05-06T19:11:26.434Z",
+      "active": true
+    },
+    {
+      "id": "ses_5b195b57",
+      "token": "90784d0730e4ab43d27ae4b768fd580bd284",
+      "userId": "usr_alex",
+      "device": "Browser prototype",
+      "location": "Local workstation",
+      "lastActive": "2026-05-06T13:20:58.437Z",
+      "active": true
+    },
+    {
+      "id": "ses_a6aecb47",
+      "token": "2363d029f689cf0727f7e5be9294d39598bc",
+      "userId": "usr_alex",
+      "device": "Browser prototype",
+      "location": "Local workstation",
+      "lastActive": "2026-05-06T13:17:30.991Z",
+      "active": true
+    },
+    {
+      "id": "ses_9f9d4f85",
+      "token": "cba54ea28d82dbf30fdae4a27809ccc97b5a",
+      "userId": "usr_alex",
+      "device": "Browser prototype",
+      "location": "Local workstation",
+      "lastActive": "2026-05-06T13:07:35.027Z",
+      "active": true
+    },
+    {
+      "id": "ses_6f363540",
+      "token": "8d064ffe3ff882939e5397f31fd515aecdac",
+      "userId": "usr_alex",
+      "device": "Browser prototype",
+      "location": "Local workstation",
+      "lastActive": "2026-05-06T13:05:36.571Z",
+      "active": true
+    },
+    {
+      "id": "ses_62285f75",
+      "token": "2890adfb523e458ecad1325999f1a626a747",
+      "userId": "usr_alex",
+      "device": "Browser prototype",
+      "location": "Local workstation",
+      "lastActive": "2026-05-06T12:55:19.553Z",
+      "active": true
+    },
+    {
+      "id": "ses_87eb8bd3",
+      "token": "f79e1f215bb509b0d6c6477d9f4b58ba1094",
+      "userId": "usr_alex",
+      "device": "Browser prototype",
+      "location": "Local workstation",
+      "lastActive": "2026-05-06T12:44:50.752Z",
+      "active": true
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "fca3c993-4e75-4c09-b883-c485e0e0ac17",
+      "timestamp": "2026-05-07T05:41:05.687Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "e6bcec71-f25a-4068-8759-d753690dcdc5",
+      "timestamp": "2026-05-07T05:41:05.595Z",
+      "eventType": "login",
+      "userId": "usr_alex",
+      "message": "New secure session started",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "b83700c3-2706-4004-9c8d-6b12495cfa9c",
+      "timestamp": "2026-05-06T19:11:26.493Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "945aba52-395a-49cb-ae53-9222f7fd2f7c",
+      "timestamp": "2026-05-06T19:11:26.435Z",
+      "eventType": "login",
+      "userId": "usr_alex",
+      "message": "New secure session started",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "e59a951c-5cb4-4eef-8d19-ec61dbcad9bc",
+      "timestamp": "2026-05-06T13:20:58.449Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "2dda561f-3f6d-4906-8a16-153f4d545bcf",
+      "timestamp": "2026-05-06T13:20:58.437Z",
+      "eventType": "login",
+      "userId": "usr_alex",
+      "message": "New secure session started",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "9cc748fc-9453-4fc7-8e46-115de1624cf5",
+      "timestamp": "2026-05-06T13:17:31.005Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "9bc047cf-8575-4658-bc81-2260bfbeaf15",
+      "timestamp": "2026-05-06T13:17:30.991Z",
+      "eventType": "session",
+      "userId": "usr_alex",
+      "message": "Profile/session data retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "fb1e100a-b1b3-4390-a752-24286301bf7e",
+      "timestamp": "2026-05-06T13:17:06.999Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "8340c2f0-952c-42c5-bca2-ba6200f8915a",
+      "timestamp": "2026-05-06T13:17:06.986Z",
+      "eventType": "login",
+      "userId": "usr_alex",
+      "message": "New secure session started",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "30a476d6-133a-419e-b8f8-55d39d670889",
+      "timestamp": "2026-05-06T13:07:35.044Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "dbe089a6-17b7-45e9-9c8f-3e0518c97154",
+      "timestamp": "2026-05-06T13:07:35.028Z",
+      "eventType": "login",
+      "userId": "usr_alex",
+      "message": "New secure session started",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "681316be-5a31-4eb9-a8af-8bb24920a526",
+      "timestamp": "2026-05-06T13:05:36.584Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "5acbbc04-faa0-4e06-8b48-5d79aece767c",
+      "timestamp": "2026-05-06T13:05:36.571Z",
+      "eventType": "login",
+      "userId": "usr_alex",
+      "message": "New secure session started",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "28eb9f64-641b-4e86-bf84-7fa0f14c5a57",
+      "timestamp": "2026-05-06T12:55:19.565Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "6ea34183-3034-4819-8c6e-3de938c19caf",
+      "timestamp": "2026-05-06T12:55:19.553Z",
+      "eventType": "session",
+      "userId": "usr_alex",
+      "message": "Profile/session data retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "f3cf7879-7bf0-423f-a2ac-67a021de9d79",
+      "timestamp": "2026-05-06T12:45:50.749Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "583a7fb2-5f76-4092-93fb-b14f4532cfcb",
+      "timestamp": "2026-05-06T12:45:50.736Z",
+      "eventType": "login",
+      "userId": "usr_alex",
+      "message": "New secure session started",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "f5705f57-2778-4410-93b8-07c7a3392685",
+      "timestamp": "2026-05-06T12:44:50.764Z",
+      "eventType": "audit",
+      "userId": "usr_alex",
+      "message": "Audit logs retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "f8992caf-b0a4-44c5-96ca-c2a99a28d2ff",
+      "timestamp": "2026-05-06T12:44:50.757Z",
+      "eventType": "profile",
+      "userId": "usr_alex",
+      "message": "Security profile updated",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "cd5352f9-7c77-44c7-a99e-cf55f05a100d",
+      "timestamp": "2026-05-06T12:44:50.753Z",
+      "eventType": "session",
+      "userId": "usr_alex",
+      "message": "Profile/session data retrieved",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "71d3815a-2023-494f-80ce-80a97ea9774b",
+      "timestamp": "2026-05-06T12:44:50.714Z",
+      "eventType": "login",
+      "userId": "usr_alex",
+      "message": "New secure session started",
+      "ip": "::1",
+      "status": "Success"
+    },
+    {
+      "id": "224c0e4a-8c10-42bd-a783-db688469560b",
+      "timestamp": "2026-05-06T12:43:51.923Z",
+      "eventType": "bootstrap",
+      "userId": "system",
+      "message": "Audit store initialized",
+      "ip": "127.0.0.1",
+      "status": "Success"
+    },
+    {
+      "id": "6968af1f-3064-40be-9d01-c65dfea85bf5",
+      "timestamp": "2026-05-06T12:43:51.927Z",
+      "eventType": "session",
+      "userId": "system",
+      "message": "SecureAuth API ready",
+      "ip": "127.0.0.1",
+      "status": "Success"
+    }
+  ]
+}
